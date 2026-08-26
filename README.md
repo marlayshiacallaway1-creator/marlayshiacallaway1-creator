@@ -13,8 +13,8 @@ I'm an aspiring pediatrician with a technical focus on leveraging artificial int
 
 - **Languages:** Python, SQL, JavaScript
 - **Frameworks & Libraries:** Flask, Streamlit, Pandas, PyTorch, Scikit-Learn, LangChain
-- **AI & Cloud Tech:** ChromaDB, Hugging Face Transformers, IBM Watson NLP, OpenAI & DeepSeek APIs
-- **Tools & Databases:** Git, GitHub, SQLite, PostgreSQL, VS Code
+- **AI & Cloud Tech:** ChromaDB, IBM Watson NLP, OpenAI & DeepSeek APIs
+- **Tools & Databases:** Git, GitHub, SQLite, VS Code
 
 ---
  🌐 Connect with Me
