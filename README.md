@@ -21,4 +21,3 @@ I'm an aspiring pediatrician with a technical focus on leveraging artificial int
 
 - 📄 **Resume:** [View My Resume](https://your-resume-link-[Version 1 Resume (2) (1).pdf](https://github.com/user-attachments/files/31487722/Version.1.Resume.2.1.pdf))
 - 💼 **LinkedIn:** (www.linkedin.com/in/marlayshia-callaway-46aa823b1)
-- 
